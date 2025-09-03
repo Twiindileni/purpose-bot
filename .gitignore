@@ -1,0 +1,22 @@
+# Node
+node_modules/
+.pnpm-store/
+npm-debug.log*
+yarn-error.log*
+.next/
+.vercel/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Env/Secrets
+.env
+.env.*
+purpose-bot/.env.local
+purpose-bot/.env.*
+
+# OS/editor
+.DS_Store
+*.swp
